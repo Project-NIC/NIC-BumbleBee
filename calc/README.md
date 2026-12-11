@@ -1,7 +1,5 @@
 # calc/ — NIC-FPLG: dynamics emulator & first calculations
 
-*[English](README.md) · [Čeština](README_cs.md) · [Русский](README_ru.md)*
-
 *A dependency-light 0D emulator for the free-piston dynamics of the NIC-FPLG.
 It exists to answer the first numbers the design is waiting on (DESIGN ch.14:
 "Specific numbers TBD — first task for `calc/`").*
@@ -119,5 +117,3 @@ frequency — that rides on the combustion seeds, so read absolute numbers as
 ---
 
 *This document is live. Specific objections welcome in Issues.*
-
-★ Viva La Resistánce ★

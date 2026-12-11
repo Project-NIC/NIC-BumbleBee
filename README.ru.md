@@ -1,22 +1,24 @@
-<p align="center">
-  <img src="NICBumble.svg" width="200"/>
-</p>
+<div align="center">
+
+<img src="NICBumble.svg" width="200"/>
 
 ★ N.I.C. ★
 
-# NIC-FPLG
+# NIC-BumbleBee
 
-*[English](README.md) · [Čeština](README_cs.md) · [Русский](README_ru.md)*
+[English](README.md) · [Čeština](README.cs.md) · **Русский**
 
-*Основной является английская версия.*
+**NIC-FPLG, линейный генератор со свободным поршнем** — открытая концепция: двухтактный
+двигатель без коленчатого вала, два поршня на одном штоке, в его центре — трубчатый
+линейный генератор.
 
-## Линейный генератор со свободным поршнем — открытая концепция
+[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
+![Version: 0.5 — concept](https://img.shields.io/badge/version-0.5%20concept-blue.svg)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](LICENSE)
-[![Status: Concept](https://img.shields.io/badge/Status-concept-orange.svg)](OPEN-QUESTIONS_ru.md)
-[![Version: 0.5](https://img.shields.io/badge/version-0.5-blue.svg)](calc/)
+</div>
 
----
+> ⚠️ **Концепция 0.5:** архитектура и конструкция определены, ключевые числа подкреплены
+> 0D-моделью; ничего не построено. Что открыто: [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 ## Что такое FPLG?
 
@@ -96,10 +98,10 @@ NIC-FPLG — открытая концепция двухтактного дву
 
 | Документ | Описание |
 |---|---|
-| [DESIGN-FPLG.md](DESIGN-FPLG_ru.md) | Полная техническая концепция — 20 глав |
-| [OPEN-QUESTIONS.md](OPEN-QUESTIONS_ru.md) | Чего мы не знаем — задачи для моделирования и испытаний |
-| [calc/](calc/README_ru.md) | 0D-модели — динамика, резонанс, термодинамический цикл, управление — и что говорят их числа |
-| [CHANGELOG.md](CHANGELOG_ru.md) | Что изменилось от выпуска к выпуску |
+| [DESIGN-FPLG.md](DESIGN-FPLG.md) | Полная техническая концепция — 20 глав |
+| [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Чего мы не знаем — задачи для моделирования и испытаний |
+| [calc/](calc/README.md) | 0D-модели — динамика, резонанс, термодинамический цикл, управление — и что говорят их числа |
+| [CHANGELOG.md](CHANGELOG.md) | Что изменилось от выпуска к выпуску |
 
 ---
 
@@ -113,17 +115,10 @@ NIC-FPLG — открытая концепция двухтактного дву
 Мы рады вкладу — моделирование, динамика, производство или любой, кто найдёт
 дыру в рассуждениях. Конкретное возражение ценнее аплодисментов.
 
----
-
-## Лицензия
-
-MIT License — Copyright (c) 2026 NIC — Native Intellect Community
-
----
+Программы — под лицензией MIT, см. [LICENSE](LICENSE).
 
 ## Благодарности
 
-Брату — за советы в ходе разработки этого проекта.
-За техническое рецензирование при разработке концепции — ИИ-ассистенту Claude (Anthropic).
+ИИ-ассистенту Claude (Anthropic) — за большую помощь в работе над этим проектом.
 
-★ Viva La Resistánce ★
+Vive la résistance ! ✊

@@ -1,7 +1,5 @@
 # NIC-FPLG — Technical Concept Description
 
-*[English](DESIGN-FPLG.md) · [Čeština](DESIGN-FPLG_cs.md) · [Русский](DESIGN-FPLG_ru.md)*
-
 *Two-stroke two-cylinder linear engine with an integrated linear generator.*
 *Status: concept. Values marked (TBD) are waiting on simulation or calculation — see [`OPEN-QUESTIONS.md`](OPEN-QUESTIONS.md). First 0D dynamics results now exist in [`calc/`](calc/) and are folded into the chapters below.*
 
@@ -573,5 +571,3 @@ radii, wrought grain, conical springs without surge).
 
 *This document is live — each chapter will be refined as simulations and
 prototype tests produce results. Specific objections welcome in Issues.*
-
-★ Viva La Resistánce ★

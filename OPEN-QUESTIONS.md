@@ -1,7 +1,5 @@
 # Open Questions — What We Don't Know Yet
 
-*[English](OPEN-QUESTIONS.md) · [Čeština](OPEN-QUESTIONS_cs.md) · [Русский](OPEN-QUESTIONS_ru.md)*
-
 *An honest list. The concept rests on principles that make physical sense,
 but the numbers don't exist yet. This is a brief for simulations, calculations,
 and a prototype — and an open invitation: if you can advance any item here,
@@ -176,7 +174,3 @@ applause and more than a blanket dismissal.*
 
 Each of these can be verified **before** spending money on manufacturing.
 That is why this file is in the repo first.
-
----
-
-★ Viva La Resistánce ★

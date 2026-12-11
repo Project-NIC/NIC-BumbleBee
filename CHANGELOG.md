@@ -1,7 +1,5 @@
 # Changelog
 
-*[English](CHANGELOG.md) · [Čeština](CHANGELOG_cs.md) · [Русский](CHANGELOG_ru.md)*
-
 All notable changes to NIC-FPLG.
 
 ---

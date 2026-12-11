@@ -1,20 +1,23 @@
-<p align="center">
-  <img src="NICBumble.svg" width="200"/>
-</p>
+<div align="center">
+
+<img src="NICBumble.svg" width="200"/>
 
 ★ N.I.C. ★
 
-# NIC-FPLG
+# NIC-BumbleBee
 
-*[English](README.md) · [Čeština](README_cs.md) · [Русский](README_ru.md)*
+**English** · [Čeština](README.cs.md) · [Русский](README.ru.md)
 
-## Free-Piston Linear Generator — Open Concept
+**NIC-FPLG, a free-piston linear generator** — an open concept: a two-stroke engine without a
+crankshaft, its two pistons on one rod, a tubular linear generator at the rod's centre.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](LICENSE)
-[![Status: Concept](https://img.shields.io/badge/Status-concept-orange.svg)](OPEN-QUESTIONS.md)
-[![Version: 0.5](https://img.shields.io/badge/version-0.5-blue.svg)](calc/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
+![Version: 0.5 — concept](https://img.shields.io/badge/version-0.5%20concept-blue.svg)
 
----
+</div>
+
+> ⚠️ **Concept 0.5:** the architecture and the design are defined, and a 0D model backs the
+> key numbers; nothing is built. What is open: [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 ## What is FPLG?
 
@@ -108,17 +111,10 @@ are next.
 Contributions welcome — simulation, dynamics, manufacturing, or anyone who
 finds a hole in the reasoning. A specific objection is worth more than applause.
 
----
-
-## License
-
-MIT License — Copyright (c) 2026 NIC — Native Intellect Community
-
----
+The software under the MIT licence, see [LICENSE](LICENSE).
 
 ## Acknowledgements
 
-Brother for advice during the development of this project.
-For technical review during concept development, to AI assistant Claude (Anthropic).
+To the AI assistant Claude (Anthropic), for its great help with this project.
 
-★ Viva La Resistánce ★
+Vive la résistance ! ✊

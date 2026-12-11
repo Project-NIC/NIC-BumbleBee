@@ -1,22 +1,23 @@
-<p align="center">
-  <img src="NICBumble.svg" width="200"/>
-</p>
+<div align="center">
+
+<img src="NICBumble.svg" width="200"/>
 
 ★ N.I.C. ★
 
-# NIC-FPLG
+# NIC-BumbleBee
 
-*[English](README.md) · [Čeština](README_cs.md) · [Русский](README_ru.md)*
+[English](README.md) · **Čeština** · [Русский](README.ru.md)
 
-*Závazná je anglická verze.*
+**NIC-FPLG, lineární generátor s volným pístem** — otevřený koncept: dvoutaktní motor bez
+klikového hřídele, dva písty na jedné tyči a v jejím středu trubkový lineární generátor.
 
-## Lineární generátor s volným pístem — otevřený koncept
+[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/licenses/MIT)
+![Version: 0.5 — concept](https://img.shields.io/badge/version-0.5%20concept-blue.svg)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](LICENSE)
-[![Status: Concept](https://img.shields.io/badge/Status-concept-orange.svg)](OPEN-QUESTIONS_cs.md)
-[![Version: 0.5](https://img.shields.io/badge/version-0.5-blue.svg)](calc/)
+</div>
 
----
+> ⚠️ **Koncept 0.5:** architektura a návrh jsou dané a klíčová čísla podkládá 0D model; nic
+> není postavené. Co je otevřené: [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
 ## Co je FPLG?
 
@@ -93,10 +94,10 @@ zvyšovat.
 
 | Dokument | Popis |
 |---|---|
-| [DESIGN-FPLG.md](DESIGN-FPLG_cs.md) | Úplný technický koncept — 20 kapitol |
-| [OPEN-QUESTIONS.md](OPEN-QUESTIONS_cs.md) | Co nevíme — úkoly pro simulace a zkoušky |
-| [calc/](calc/README_cs.md) | 0D modely — dynamika, rezonance, termodynamický cyklus, řízení — a co říkají jejich čísla |
-| [CHANGELOG.md](CHANGELOG_cs.md) | Co se změnilo, vydání po vydání |
+| [DESIGN-FPLG.md](DESIGN-FPLG.md) | Úplný technický koncept — 20 kapitol |
+| [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md) | Co nevíme — úkoly pro simulace a zkoušky |
+| [calc/](calc/README.md) | 0D modely — dynamika, rezonance, termodynamický cyklus, řízení — a co říkají jejich čísla |
+| [CHANGELOG.md](CHANGELOG.md) | Co se změnilo, vydání po vydání |
 
 ---
 
@@ -110,17 +111,10 @@ a prototyp.
 Příspěvky jsou vítány — simulace, dynamika, výroba, nebo kdokoli, kdo najde díru
 v úvahách. Konkrétní námitka má větší cenu než potlesk.
 
----
-
-## Licence
-
-MIT License — Copyright (c) 2026 NIC — Native Intellect Community
-
----
+Software pod licencí MIT, viz [LICENSE](LICENSE).
 
 ## Poděkování
 
-Bratrovi za rady během vývoje tohoto projektu.
-Za technickou oponenturu během vývoje konceptu AI asistentovi Claude (Anthropic).
+AI asistentovi Claude (Anthropic) za velkou pomoc s tímto projektem.
 
-★ Viva La Resistánce ★
+Vive la résistance ! ✊
